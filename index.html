@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Olima Café | Vitória</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&family=Familjen+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#25140d;--tij:#a8493f;--tijc:#c76a5e;--pis:#a9b870;--cre:#f6ecdd;--ac:#fffaf2;--r:6px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Familjen Grotesk',sans-serif;background:var(--cre);color:var(--esp);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Literata,serif;font-weight:600;line-height:1.1}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-block;background:var(--tij);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:2px;border:2px solid var(--tij)}
+.btn.alt{background:transparent;border-color:#f6ecdd;color:#f6ecdd}
+.btn.mini{padding:10px 16px;font-size:15px}
+.top{background:var(--esp);color:var(--cre);display:grid;grid-template-columns:minmax(0,1fr)}
+.top .ph{order:-1;aspect-ratio:4/4.2;overflow:hidden}
+.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 20px 44px}
+.eb{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--pis);font-weight:600;margin-bottom:14px}
+.top h1{font-size:clamp(38px,10.5vw,64px);margin-bottom:16px}
+.top h1 em{color:var(--pis);font-weight:400}
+.top p.l{color:#e8d9c3;max-width:30em;margin-bottom:26px}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.faixa{background:var(--pis);color:var(--esp);text-align:center;padding:18px 20px;font-weight:600}
+.faixa b{font-family:Literata,serif;font-size:28px;margin-right:8px}
+section{padding:72px 0}
+h2{font-size:clamp(30px,7.5vw,46px);margin-bottom:12px}
+.sub{max-width:34em;margin-bottom:34px;color:#5a4332}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--ac);box-shadow:6px 6px 0 var(--tij);border-radius:2px;display:flex;flex-direction:column;min-width:0}
+.card:first-child{grid-column:1/-1}
+.card .pic{aspect-ratio:1/1;overflow:hidden}
+.card:first-child .pic{aspect-ratio:4/3}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:14px 14px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:19px}.cb p{font-size:15px;color:#5a4332;flex:1}
+.casa{background:var(--tij);color:#fff}
+.casa .w{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{aspect-ratio:4/5;overflow:hidden;max-height:560px}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{margin-bottom:14px}
+.casa .fr{font-family:Literata,serif;font-style:italic;font-size:clamp(24px,6vw,36px);line-height:1.25;margin-bottom:20px}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1/1;overflow:hidden}.g img{width:100%;height:100%;object-fit:cover}
+.deps{background:var(--esp);color:var(--cre)}
+.deps h2{color:var(--cre)}
+.deps .gd{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep{border-top:3px solid var(--pis);padding-top:16px}
+.dep blockquote{font-family:Literata,serif;font-style:italic;font-size:18px;line-height:1.5;margin-bottom:12px}
+.dep figcaption{font-weight:600;color:var(--pis)}.dep figcaption span{color:#cdbfa8;font-weight:400}
+.ped form{background:var(--ac);border:2px solid var(--esp);padding:22px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:8px;margin-bottom:16px}
+legend{font-family:Literata,serif;font-size:22px;margin-bottom:8px}
+fieldset label{display:block;padding:12px 14px;border:2px solid #d9c8ad;cursor:pointer;background:var(--cre)}
+fieldset label input{margin-right:10px;accent-color:var(--tij)}
+label:has(input[type=checkbox]:checked){background:var(--esp);color:var(--cre);border-color:var(--esp)}
+label:has(:focus-visible){outline:3px solid var(--tijc);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:12px;border:2px solid #d9c8ad;font:inherit;margin:6px 0 14px;background:#fff}
+[data-msg]{background:var(--cre);padding:12px;margin-bottom:16px;font-size:15px;border-left:4px solid var(--tij)}
+details{border-bottom:1px solid #cdb99b;padding:16px 0}
+summary{font-family:Literata,serif;font-weight:600;font-size:19px;cursor:pointer}
+details p{margin-top:10px;color:#5a4332;max-width:40em}
+.hor{background:var(--ac)}
+.hor .w{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;border-bottom:1px solid #d9c8ad;padding:11px 0}
+footer{background:var(--esp);color:#cdbfa8;text-align:center;padding:36px 20px 110px;font-size:14px}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:20;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.fix.on{transform:none}
+@media(min-width:860px){
+ body{font-size:18px}
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(90vh,760px)}
+ .top .ph{order:2;aspect-ratio:auto;height:100%}
+ .top .tx{padding:64px max(40px,calc((100vw - 1120px)/2)) 64px max(40px,calc((100vw - 1120px)/2));align-self:center}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+ .card:first-child{grid-column:auto}.card:first-child .pic{aspect-ratio:1/1}
+ .casa .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:60px}
+ .gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .deps .gd{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+ .hor .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fix{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+</style></head><body>
+<header class="top"><div class="ph"><img src="img/hero.jpg" alt="Sonhos com açúcar de confeiteiro e pistache" data-entra="foto"></div>
+<div class="tx"><p class="eb" data-abre="0">Olima Café · Jardim Camburi, Vitória</p>
+<h1 data-abre="1">Sonho no açúcar, <em>café na xícara</em>, brunch na varanda.</h1>
+<p class="l" data-abre="2">Sonhos recheados, torta de pêssego, canelés, latte e brunch com ovos e bacon. Escolha aqui e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn alt" href="#vitrine">Ver o que tem</a></div></div></header>
+<div class="faixa"><b>4,6</b> nota no Google, com 553 avaliações</div>
+<section id="vitrine"><div class="w"><p class="eb" style="color:var(--tij)">A vitrine</p><h2>O que sai da cozinha</h2><p class="sub">Cinco para começar. Toque em pedir e a mensagem já vai pronta.</p><div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/sonho.jpg" alt="Sonhos recheados" loading="lazy"></div><div class="cb"><h3>Sonhos recheados</h3><p>Bomba macia com açúcar de confeiteiro e creme de pistache por cima.</p><a data-btn class="btn mini" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sonhos%20recheados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/torta.jpg" alt="Torta de pêssego" loading="lazy"></div><div class="cb"><h3>Torta de pêssego</h3><p>Camadas de creme e pêssego em calda, de comer de colher cheia.</p><a data-btn class="btn mini" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torta%20de%20p%C3%AAssego.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/canele.jpg" alt="Canelés" loading="lazy"></div><div class="cb"><h3>Canelés</h3><p>Casquinha dourada e caramelizada, com um toque de creme no topo.</p><a data-btn class="btn mini" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Canel%C3%A9s.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/latte.jpg" alt="Latte" loading="lazy"></div><div class="cb"><h3>Latte</h3><p>Café com leite e arte de coração, servido na xícara de vidro.</p><a data-btn class="btn mini" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Latte.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/brunch.jpg" alt="Brunch com ovos e bacon" loading="lazy"></div><div class="cb"><h3>Brunch com ovos e bacon</h3><p>Ovos cremosos, bacon crocante e pão para acompanhar.</p><a data-btn class="btn mini" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Brunch%20com%20ovos%20e%20bacon.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w"><div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada da Olima com guarda-sóis e mesas na varanda" loading="lazy"></div><div><p class="eb" style="color:#f6ecdd">A casa</p><h2>Mesa na varanda, guarda-sol aberto.</h2><p class="fr" data-palavras>Um café de bairro para sentar, pedir devagar e voltar no dia seguinte.</p><p>A Olima fica na Av. Gov. Euríco Rezende, 40, Loja 15, em Jardim Camburi. A varanda tem mesas e guarda-sóis para o café da manhã e o almoço.</p><a data-btn class="btn alt" href="https://maps.google.com/?cid=12558171141382284055" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<section class="gal"><div class="w"><p class="eb" style="color:var(--tij)">De perto</p><h2>Detalhes da mesa</h2><div class="gr" style="margin-top:28px"><div class="g g1"><img src="img/g1.jpg" alt="" loading="lazy"></div><div class="g g2"><img src="img/g2.jpg" alt="" loading="lazy"></div><div class="g g3"><img src="img/g3.jpg" alt="" loading="lazy"></div><div class="g g4"><img src="img/g4.jpg" alt="" loading="lazy"></div><div class="g g5"><img src="img/g5.jpg" alt="" loading="lazy"></div><div class="g g6"><img src="img/g6.jpg" alt="" loading="lazy"></div></div></div></section>
+<section class="deps"><div class="w"><p class="eb">Quem foi</p><h2>Quem deu 5 estrelas</h2><div class="gd" style="margin-top:30px"><figure class="dep"><blockquote>Amei o Olima! Queijo quente com cebola caramelizada surreal, sabor da cebola equilibrado sem ser forte mas mesmo assim muito presente. O brunch com ovos cremosos também estava uma delícia. O destaque especial vai pro café coado, nunca tomei um café tão gostoso na minha vida!!!!! Atendimento ótimo também, muito gentil e ágil.</blockquote><figcaption>Beatriz I. <span>no Google</span></figcaption></figure><figure class="dep"><blockquote>Tudo o que pedimos estava delicioso: brunch com ovos e bacon, sanduíche de carne de panela, bolo de limão siciliano com pistache e media luna com pistache. Pratos bem servidos e vieram rápido, apesar do café estar muito cheio. Atendimento atencioso e simpático. Fizeram a gentileza de me fornecer uma xícara de chá quente para que eu preparasse meu chá. Recomendo a todos.</blockquote><figcaption>Helô F. <span>no Google</span></figcaption></figure><figure class="dep"><blockquote>Olima é aquela cafeteria que te ganha nos detalhes e qualidade. Tudo é muito gostoso, o atendimento é excelente e o espaço é um charme. A rabanada de pistache é sensacional.</blockquote><figcaption>Ingra N. <span>no Google</span></figcaption></figure><figure class="dep"><blockquote>Ambiente muito bonito e agradável. Comida gostosa e atendimento cordial. Boa opção de almoço em Jardim Camburi.</blockquote><figcaption>Julianna T. <span>no Google</span></figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><p class="eb" style="color:var(--tij)">Pedido</p><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e a gente escreve a mensagem para você.</p>
+<form data-pedido="5527997897807" data-oi="Oi, Olima! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="sonhos recheados" checked>sonhos recheados</label><label><input type="checkbox" value="torta de pêssego">torta de pêssego</label><label><input type="checkbox" value="canelés">canelés</label><label><input type="checkbox" value="latte">latte</label><label><input type="checkbox" value="brunch com ovos e bacon">brunch com ovos e bacon</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Olima! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn" href="https://wa.me/5527997897807" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section style="padding-top:0"><div class="w"><h2>Dúvidas</h2><div style="margin-top:20px;max-width:760px"><details><summary>Como faço o pedido?</summary><p>Escolha o que quer em “Monte o seu pedido” ou toque em Pedir no item. A mensagem já vai pronta para o WhatsApp da Olima.</p></details><details><summary>Quanto custa?</summary><p>Os valores a Olima passa na conversa pelo WhatsApp.</p></details><details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>De terça a sexta, das 9h às 19h. Sábado e domingo, das 8h às 18h. Segunda a casa fecha.</p></details><details><summary>Dá para ir aí?</summary><p>Dá. Estamos na Av. Gov. Euríco Rezende, 40, Loja 15, Jardim Camburi, Vitória. Tem mesas na varanda.</p></details><details><summary>O que tem hoje?</summary><p>O cardápio varia: pergunte no WhatsApp o que está saindo hoje.</p></details></div></div></section>
+<section class="hor"><div class="w"><div><p class="eb" style="color:var(--tij)">Horário</p><h2>Quando abrimos</h2><ul style="margin-top:18px"><li><span>Segunda</span><b>Fechado</b></li><li><span>Terça</span><b>9h às 19h</b></li><li><span>Quarta</span><b>9h às 19h</b></li><li><span>Quinta</span><b>9h às 19h</b></li><li><span>Sexta</span><b>9h às 19h</b></li><li><span>Sábado</span><b>8h às 18h</b></li><li><span>Domingo</span><b>8h às 18h</b></li></ul></div><div><p class="eb" style="color:var(--tij)">Endereço</p><h2>Venha tomar um café</h2><p style="margin:16px 0 22px">Av. Gov. Euríco Rezende, 40, Loja 15<br>Jardim Camburi, Vitória - ES, 29092-030</p><a data-btn class="btn" href="https://maps.google.com/?cid=12558171141382284055" target="_blank" rel="noopener">Abrir no Google Maps</a></div></div></section>
+<footer>Olima Café · Jardim Camburi, Vitória - ES</footer>
+<a data-btn class="btn fix" id="fix" href="https://wa.me/5527997897807?text=Oi%2C%20Olima%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
